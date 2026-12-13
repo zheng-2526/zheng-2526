@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "game": 2,
-  "ply": 1,
-  "turn": "black",
+  "ply": 2,
+  "turn": "red",
   "board": [
     [
       "r",
-      "h",
+      "",
       "e",
       "a",
       "k",
@@ -29,7 +29,7 @@
     [
       "",
       "c",
-      "",
+      "h",
       "",
       "",
       "",
@@ -118,7 +118,7 @@
   "status": "playing",
   "winner": null,
   "reason": "",
-  "quiet": 1,
+  "quiet": 2,
   "history": [
     {
       "ply": 1,
@@ -129,15 +129,27 @@
       "piece": "C",
       "captured": "",
       "check": false
+    },
+    {
+      "ply": 2,
+      "move": "b0c2",
+      "actor": "sawakage",
+      "issue": 5,
+      "at": "2026-12-13T16:18:39.786099+00:00",
+      "piece": "h",
+      "captured": "",
+      "check": false
     }
   ],
   "positions": [
     "rheakaehr/........./.c.....c./p.p.p.p.p/........./........./P.P.P.P.P/.C.....C./........./RHEAKAEHR:red",
-    "rheakaehr/........./.c.....c./p.p.p.p.p/........./........./P.P.P.P.P/....C..C./........./RHEAKAEHR:black"
+    "rheakaehr/........./.c.....c./p.p.p.p.p/........./........./P.P.P.P.P/....C..C./........./RHEAKAEHR:black",
+    "r.eakaehr/........./.ch....c./p.p.p.p.p/........./........./P.P.P.P.P/....C..C./........./RHEAKAEHR:red"
   ],
   "processed_issues": [
     3,
-    4
+    4,
+    5
   ],
-  "last_move": "b7e7"
+  "last_move": "b0c2"
 }
